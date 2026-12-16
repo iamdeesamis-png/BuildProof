@@ -1,0 +1,16 @@
+{
+  "schema":"BuildProofProvenance/1",
+  "builder":"synthetic-builder",
+  "source_sha256":"1111111111111111111111111111111111111111111111111111111111111111",
+  "recipe":{
+    "builder":"synthetic-builder",
+    "steps":["compile source","package artifact"],
+    "inputs":[{"name":"z.py","sha256":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"},{"name":"a.py","sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}],
+    "outputs":[{"name":"app.bin"}],
+    "environment":{"build_timestamp":"2026-12-16T00:00:00Z"},
+    "metadata":{"working_directory":"/home/synthetic/work"}
+  },
+  "toolchain":{"platform":"linux","architecture":"x86_64","tools":[{"name":"compiler","version":"latest","pinned":false}]},
+  "inputs":[{"name":"z.py","sha256":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"},{"name":"a.py","sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}],
+  "output_sha256":"2222222222222222222222222222222222222222222222222222222222222222"
+}

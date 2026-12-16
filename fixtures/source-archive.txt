@@ -1,0 +1,3 @@
+SYNTHETIC SOURCE ARCHIVE — NOT A REAL PROJECT
+src/main.py
+src/config.json

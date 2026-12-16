@@ -1,0 +1,90 @@
+{
+  "schema": "BuildProof/1",
+  "provenance": {
+    "schema": "BuildProofProvenance/1",
+    "builder": "synthetic-builder",
+    "source_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "recipe": {
+      "builder": "synthetic-builder",
+      "steps": [
+        "compile source",
+        "package artifact"
+      ],
+      "inputs": [
+        {
+          "name": "src/config.json",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "size_bytes": 20
+        },
+        {
+          "name": "src/main.py",
+          "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "size_bytes": 42
+        }
+      ],
+      "outputs": [
+        {
+          "name": "app.bin",
+          "kind": "binary"
+        }
+      ],
+      "environment": {
+        "network_access": false,
+        "locale": "C",
+        "timezone": "UTC"
+      },
+      "metadata": {
+        "purpose": "synthetic-fixture"
+      }
+    },
+    "toolchain": {
+      "platform": "linux",
+      "architecture": "x86_64",
+      "tools": [
+        {
+          "name": "compiler",
+          "version": "1.0.0",
+          "pinned": true,
+          "digest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+        },
+        {
+          "name": "packager",
+          "version": "2.1.0",
+          "pinned": true
+        }
+      ]
+    },
+    "inputs": [
+      {
+        "name": "src/config.json",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "size_bytes": 20
+      },
+      {
+        "name": "src/main.py",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "size_bytes": 42
+      }
+    ],
+    "output_sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+  },
+  "validation": {
+    "valid": true,
+    "source_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "output_sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+    "recipe_sha256": "2374f2b03fa2622d7e2f568f1a8b208f96a81513dbc6d53e667eca5aa5aafb38",
+    "toolchain_sha256": "23edcd243e00590cd66c5903116a31cff69262619ac881182eda548fff89a6e9",
+    "input_manifest_sha256": "e9c92b4622ebc133e4bb4311b3cdffaea563141bc3924a1dca0596772489335e",
+    "nondeterminism": {
+      "flags": [],
+      "flag_count": 0,
+      "deterministic_inputs": true
+    }
+  },
+  "correlations": {
+    "references": [],
+    "count": 0,
+    "read_only": true
+  },
+  "report_sha256": "0b4d82a3314e3a1dbea86822aed09546188850e1e071ce53a57f6e127de2115e"
+}

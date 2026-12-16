@@ -1,0 +1,50 @@
+test_apkproof_correlation (test_buildproof.BuildProofTests.test_apkproof_correlation) ... ok
+test_audit_chain_tamper (test_buildproof.BuildProofTests.test_audit_chain_tamper) ... ok
+test_builder_identity_mismatch_rejected (test_buildproof.BuildProofTests.test_builder_identity_mismatch_rejected) ... ok
+test_cli_compare (test_buildproof.BuildProofTests.test_cli_compare) ... ok
+test_cli_fingerprint (test_buildproof.BuildProofTests.test_cli_fingerprint) ... ok
+test_cli_validate_report (test_buildproof.BuildProofTests.test_cli_validate_report) ... ok
+test_correlation_readonly (test_buildproof.BuildProofTests.test_correlation_readonly) ... ok
+test_dependencyproof_correlation (test_buildproof.BuildProofTests.test_dependencyproof_correlation) ... ok
+test_dependencyproof_report_tamper_rejected (test_buildproof.BuildProofTests.test_dependencyproof_report_tamper_rejected) ... ok
+test_dependencyproof_tamper_rejected (test_buildproof.BuildProofTests.test_dependencyproof_tamper_rejected) ... ok
+test_duplicate_input_names_rejected (test_buildproof.BuildProofTests.test_duplicate_input_names_rejected) ... ok
+test_fuzz_input_manifests (test_buildproof.BuildProofTests.test_fuzz_input_manifests) ... ok
+test_fuzz_provenance_types (test_buildproof.BuildProofTests.test_fuzz_provenance_types) ... ok
+test_incomplete_build_records_rejected (test_buildproof.BuildProofTests.test_incomplete_build_records_rejected) ... ok
+test_input_add_remove_and_change (test_buildproof.BuildProofTests.test_input_add_remove_and_change) ... ok
+test_input_hash_malformed_rejected (test_buildproof.BuildProofTests.test_input_hash_malformed_rejected) ... ok
+test_input_order_normalized_for_comparison (test_buildproof.BuildProofTests.test_input_order_normalized_for_comparison) ... ok
+test_invalid_signproof_rejected (test_buildproof.BuildProofTests.test_invalid_signproof_rejected) ... ok
+test_latest_toolchain_is_not_pinned (test_buildproof.BuildProofTests.test_latest_toolchain_is_not_pinned) ... ok
+test_malformed_input_rejected (test_buildproof.BuildProofTests.test_malformed_input_rejected) ... ok
+test_malformed_provenance_rejected (test_buildproof.BuildProofTests.test_malformed_provenance_rejected) ... ok
+test_malformed_source_hash_rejected (test_buildproof.BuildProofTests.test_malformed_source_hash_rejected) ... ok
+test_missing_provenance_schema_rejected (test_buildproof.BuildProofTests.test_missing_provenance_schema_rejected) ... ok
+test_non_reproducible_output_detected (test_buildproof.BuildProofTests.test_non_reproducible_output_detected) ... ok
+test_nondeterminism_absolute_path (test_buildproof.BuildProofTests.test_nondeterminism_absolute_path) ... ok
+test_nondeterminism_timestamp (test_buildproof.BuildProofTests.test_nondeterminism_timestamp) ... ok
+test_nondeterminism_unpinned_toolchain (test_buildproof.BuildProofTests.test_nondeterminism_unpinned_toolchain) ... ok
+test_nondeterminism_unstable_order (test_buildproof.BuildProofTests.test_nondeterminism_unstable_order) ... ok
+test_provenance_valid (test_buildproof.BuildProofTests.test_provenance_valid) ... ok
+test_recipe_drift_detected (test_buildproof.BuildProofTests.test_recipe_drift_detected) ... ok
+test_recipe_input_manifest_mismatch_rejected (test_buildproof.BuildProofTests.test_recipe_input_manifest_mismatch_rejected) ... ok
+test_recipe_inventory (test_buildproof.BuildProofTests.test_recipe_inventory) ... ok
+test_recipe_missing_steps_rejected (test_buildproof.BuildProofTests.test_recipe_missing_steps_rejected) ... ok
+test_report_digest_and_redaction (test_buildproof.BuildProofTests.test_report_digest_and_redaction) ... ok
+test_report_hash_chained (test_buildproof.BuildProofTests.test_report_hash_chained) ... ok
+test_report_tamper_detected (test_buildproof.BuildProofTests.test_report_tamper_detected) ... ok
+test_reproducible_build_match (test_buildproof.BuildProofTests.test_reproducible_build_match) ... ok
+test_signproof_correlation (test_buildproof.BuildProofTests.test_signproof_correlation) ... ok
+test_source_archive_fingerprint (test_buildproof.BuildProofTests.test_source_archive_fingerprint) ... ok
+test_source_change_detected (test_buildproof.BuildProofTests.test_source_change_detected) ... ok
+test_source_fingerprint_match (test_buildproof.BuildProofTests.test_source_fingerprint_match) ... ok
+test_source_mismatch_blocked (test_buildproof.BuildProofTests.test_source_mismatch_blocked) ... ok
+test_toolchain_bad_shape_rejected (test_buildproof.BuildProofTests.test_toolchain_bad_shape_rejected) ... ok
+test_toolchain_drift_detected (test_buildproof.BuildProofTests.test_toolchain_drift_detected) ... ok
+test_toolchain_inventory (test_buildproof.BuildProofTests.test_toolchain_inventory) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.376s
+
+OK

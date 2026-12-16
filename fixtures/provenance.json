@@ -1,0 +1,29 @@
+{
+  "schema":"BuildProofProvenance/1",
+  "builder":"synthetic-builder",
+  "source_sha256":"1111111111111111111111111111111111111111111111111111111111111111",
+  "recipe":{
+    "builder":"synthetic-builder",
+    "steps":["compile source","package artifact"],
+    "inputs":[
+      {"name":"src/config.json","sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","size_bytes":20},
+      {"name":"src/main.py","sha256":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb","size_bytes":42}
+    ],
+    "outputs":[{"name":"app.bin","kind":"binary"}],
+    "environment":{"network_access":false,"locale":"C","timezone":"UTC"},
+    "metadata":{"purpose":"synthetic-fixture"}
+  },
+  "toolchain":{
+    "platform":"linux",
+    "architecture":"x86_64",
+    "tools":[
+      {"name":"compiler","version":"1.0.0","pinned":true,"digest":"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"},
+      {"name":"packager","version":"2.1.0","pinned":true}
+    ]
+  },
+  "inputs":[
+    {"name":"src/config.json","sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","size_bytes":20},
+    {"name":"src/main.py","sha256":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb","size_bytes":42}
+  ],
+  "output_sha256":"2222222222222222222222222222222222222222222222222222222222222222"
+}

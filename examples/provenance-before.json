@@ -1,0 +1,9 @@
+{
+  "schema":"BuildProofProvenance/1",
+  "builder":"synthetic-builder",
+  "source_sha256":"1111111111111111111111111111111111111111111111111111111111111111",
+  "recipe":{"builder":"synthetic-builder","steps":["compile","package"],"inputs":[{"name":"main.py","sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}],"outputs":[{"name":"app.bin"}]},
+  "toolchain":{"platform":"linux","architecture":"x86_64","tools":[{"name":"compiler","version":"1.0","pinned":true}]},
+  "inputs":[{"name":"main.py","sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}],
+  "output_sha256":"2222222222222222222222222222222222222222222222222222222222222222"
+}

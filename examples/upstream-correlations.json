@@ -1,0 +1,26 @@
+{
+  "references": [
+    {
+      "source": "ApkProof",
+      "artifact_sha256": "8a638debebe89fa08aa9e22e79c5e8c0abe02ce86051f47ce4b9ab75a4864a05",
+      "zip_valid": true,
+      "signer_verified": true,
+      "dependency_coverage": "NOT_PROVIDED_BY_APKPROOF"
+    },
+    {
+      "source": "SignProof",
+      "evidence_sha256": "608c07feee7fa345cae935f6230ddfaf22242a3972fb5461a2f1a17379bf67dc",
+      "decision": "ALLOW",
+      "dependency_coverage": "NOT_PROVIDED_BY_SIGNPROOF"
+    },
+    {
+      "source": "DependencyProof",
+      "report_sha256": "fc9a972fd1e2c50dcce621538acf9c74c74b876909358feed7f2a1c1d5569142",
+      "sbom_sha256": "8f352b1928d25e84a45682b07ce3598b00716bc7d67a7cfa1aab13b8d9c954f0",
+      "component_count": 4,
+      "policy_decision": "BLOCKED"
+    }
+  ],
+  "count": 3,
+  "read_only": true
+}

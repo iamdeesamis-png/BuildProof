@@ -1,0 +1,18 @@
+{
+  "tools": [
+    {
+      "name": "compiler",
+      "version": "1.0.0",
+      "pinned": true,
+      "digest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "name": "packager",
+      "version": "2.1.0",
+      "pinned": true,
+      "digest": null
+    }
+  ],
+  "platform": "linux",
+  "architecture": "x86_64"
+}

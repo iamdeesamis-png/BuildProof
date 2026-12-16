@@ -1,0 +1,8 @@
+{
+  "builder": "synthetic-builder",
+  "steps": ["compile source", "package artifact"],
+  "inputs": [{"name":"src/config.json","sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","size_bytes":20},{"name":"src/main.py","sha256":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb","size_bytes":42}],
+  "outputs": [{"name":"app.bin","kind":"binary"}],
+  "environment": {"network_access": false, "locale": "C", "timezone": "UTC"},
+  "metadata": {"purpose":"synthetic-fixture"}
+}
